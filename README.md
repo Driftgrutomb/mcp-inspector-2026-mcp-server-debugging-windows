@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="MCP Inspector 2026 logo" width="96"></p>
 <h1 align="center">MCP Inspector 2026</h1>
 <p align="center">Debugs Model Context Protocol servers four ways: React web UI with a live message console, a scriptable CLI, an Ink terminal UI, and the experimental mcpdo connection CLI</p>
+<p align="center"><b>MCP Inspector 2026 2.21.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -170,6 +171,14 @@ The legacy v1 line lives on the v1/main branch and receives security fixes only,
 Yes. The inspector connects to servers over HTTP as well as stdio, handles OAuth for remote ones, and the local web UI binds 127.0.0.1 so only your machine can reach the backend that spawns child processes.
 
 </details>
+
+<details>
+<summary>Where can I download MCP Inspector 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the MCP Inspector 2026 2.21.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: mcp inspector 2026 free download, mcp inspector 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
