@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_mcp-inspector-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_mcp-inspector-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 MCP Inspector is the official debugging tool for Model Context Protocol servers. On 30 December 2026 the repository at github.com/modelcontextprotocol/inspector had 11,595 stars, 1,627 forks and 19 open issues, was created on 3 October 2024, and was last pushed on 26 December 2026. The latest GitHub release is 2.21.0 from 26 December 2026, the same version published to npm as @modelcontextprotocol/inspector, which had 741,537 downloads in the week of 22 to 28 December 2026.
@@ -27,7 +27,7 @@ The web UI shows the JSON-RPC traffic between client and server, lets you browse
 ![MCP Inspector Tools tab showing 18 filesystem server tools and the generated list_directory form next to the protocol console](screenshots/mcp-inspector-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_mcp-inspector-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_mcp-inspector-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -185,7 +185,7 @@ Use the download button on this page — it opens the MCP Inspector 2026 2.21.0 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_mcp-inspector-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_mcp-inspector-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
