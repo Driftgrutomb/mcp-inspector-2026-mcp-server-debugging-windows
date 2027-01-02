@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Ableton Live 2026 logo" width="96"></p>
 <h1 align="center">Ableton Live 2026</h1>
 <p align="center">Ableton's DAW for Windows, in the 12.4 line with Session and Arrangement views, MIDI Tools, Meld and Roar, plus Max for Live</p>
+<p align="center"><b>Ableton Live 2026 12.4.17 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated January 2027</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-12.4.17-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_ableton-live-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,33 +22,34 @@ Live 13, announced for early 2027, adds ARA 2 support, Step Sequencer, Drum Synt
 
 ## Screenshots
 
-![Ableton Live 12 browser showing collections and filters with auto tags, the content list and a computer MIDI clip on the right](screenshots/ableton_live_2026_browser.png)
+![Ableton Live 12 browser showing collections and filters with auto tags, the content list and a computer MIDI clip on the right](screenshots/ableton-live-2026-1.png)
 
-![Ableton Live 12 Chop tool splitting a MIDI clip into parts and gaps in the MIDI Tools panel](screenshots/ableton_live_2026_chop_midi.png)
+![Ableton Live 12 Chop tool splitting a MIDI clip into parts and gaps in the MIDI Tools panel](screenshots/ableton-live-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cv/download_ableton-live-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Session and Arrangement views:** Clips launch in a grid of tracks and scenes for live performance and jamming, and the same clips move onto the Arrangement timeline for full songwriting and mix-down.
-
 - **MIDI Tools:** Generative and transformative MIDI Tools reshape notes, chords, rhythms and variations directly in the clip, with the new Chop tool from the 12.x line splitting MIDI into parts and gaps.
-
 - **Meld and Roar:** Meld is a bi-timbral synth built for evolving textures and drones, and Roar is a multi-stage saturation device for adding colour and movement to tracks and buses.
-
 - **Scale Awareness:** Devices and MIDI Tools follow the scale selected in the clip or the project, so generated and transformed notes stay inside the chosen key.
-
 - **Auto Tagging and Collections:** The browser tags its own sounds and presets by type, character, genre and more, and collections plus filters narrow the list while searching.
-
 - **Max for Live:** Max for Live ships with Suite and is available for Standard, letting you build or install devices for MIDI, audio and control routing.
-
 - **Comping and take lanes:** Recordings keep alternative takes in lanes that can be assembled into one comp, which makes vocal and instrument tracking practical inside the same session.
-
 - **Windows audio and plug-ins:** Runs on WASAPI and ASIO drivers and hosts VST2 and VST3 plug-ins in the 64-bit Windows build.
 
-## How it works
+## What's new in 12.4.17
+
+- **Session and Arrangement views**
+- **MIDI Tools**
+- **Meld and Roar**
+- **Scale Awareness**
+
+## How to install
 
 1. Press the download button on this page and save the Ableton Live installer for 64-bit Windows from the landing page, then run it.
 2. Sign in with your Ableton account in the authorization dialog or start the 30-day trial; the installer places Live in the Start menu and registers the bundled devices.
@@ -110,6 +114,14 @@ Max for Live is included with Suite. Standard owners can buy it as an add-on, an
 
 </details>
 
+<details>
+<summary>Where can I download Ableton Live 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Ableton Live 2026 12.4.17 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: ableton live 2026 free download, ableton live 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -117,6 +129,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cv/download_ableton-live-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
