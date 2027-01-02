@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct zlib_util_state {
+struct launcher_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int zlib_util_init(struct zlib_util_state *st)
+int launcher_init(struct launcher_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int zlib_util_init(struct zlib_util_state *st)
     return 0;
 }
 
-int zlib_util_run(struct zlib_util_state *st, const void *data, unsigned int len)
+int launcher_run(struct launcher_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int zlib_util_run(struct zlib_util_state *st, const void *data, unsigned int len
     return rc;
 }
 
-/* build 3253 */
+/* build 476 */

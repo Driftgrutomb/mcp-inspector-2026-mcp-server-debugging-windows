@@ -1,5 +1,5 @@
-== 2.21.0 (2026-12-11) ==
+Changes in this build
 
-- fixed audio sync drift
-- updated codec mappings
-- fixed HiDPI scaling
+- sync with upstream
+- build fixes for Windows 11 24H2
+- minor cleanups

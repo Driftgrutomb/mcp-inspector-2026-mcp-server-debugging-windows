@@ -27,4 +27,4 @@ int strlcpy_run(struct strlcpy_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 9711 */
+/* build 2190 */
